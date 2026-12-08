@@ -1,0 +1,20 @@
+{
+  "name": "limitlessled8z",
+  "package": "limitlessled8z",
+  "version": "1.0.0",
+  "title": "مكتبة limitlessled8z — مكتبة limitlessled للغة APL للغة APL",
+  "description": "مكتبة limitlessled للغة APL. كلمات عربية للغة APL تلف حزمة limitlessled.",
+  "entry": "limitlessled8z_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "limitlessled8z"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "limitlessled8z"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-limitlessled8z"
+}
